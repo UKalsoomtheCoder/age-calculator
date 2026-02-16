@@ -22,4 +22,4 @@ Aap is project ko yahan dekh sakte hain:
 3. Aapki screen par aapki umar (age) show ho jayegi!
 
 ---
-Made with ❤️ by [Aapka Naam]
+Made with ❤️ by umme kalsoom
