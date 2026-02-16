@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+  background: linear-gradient(135deg,hotpink,cyan);
+  padding: 6vw 4vw;
+}
+.box{
+    height: 20vh;
+    width: 40vw;
+    /* background-color:cornflowerblue ; */
+}
+h1{
+    color: white;
+    font-size: 5vw;
+}
+span{
+    color: deeppink;
+     font-size: 5vw;
+}
+.box1{
+    height: 15vh;
+    width: 45vw;
+    background: linear-gradient(135deg,hotpink,cyan);
+    margin-top: 4vw;
+    border-radius: 1vw;
+    padding: 1.5vw;
+}
+input{
+    height: 8.5vh ;
+    width: 30vw;
+      border-radius: 1vw;
+      border: none;
+      font-size: 2vw;
+}
+/* .box1 input::-webkit-calendar-picker-indicator{
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: auto;
+    position: absolute;
+    background-position: calc(100% - 10px);
+    background-size: 30px;
+    cursor: pointer;
+} */
+button{
+    height: 8.5vh;
+    width: 10vw;
+     border-radius: 1vw;
+      border: none;
+      background-color: deeppink;
+      margin-left: 1.5vw;
+        font-size: 2vw;
+        color: white;
+}
+.result{
+    font-size: 1.5vw;
+}
+@media (max-width:500px) and (min-width:350px) {
+h1{
+    font-size: 9vw;
+}
+span{
+     font-size: 9vw;
+}
+ button{
+    height: 7vh;
+    width: 20vw;
+    font-size: 5vw;
+    color: white;
+}
+input{
+    height: 8.5vh ;
+    width: 30vw;
+      font-size: 4vw;
+}
+.result{
+    font-size: 5vw;
+}
+}
